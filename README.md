@@ -35,24 +35,28 @@ Medival achtig met een donkere sfeer
 Hier noteer je wekelijks wat je hebt gemaakt, hoe je het hebt aangepakt en wat je hebt geleerd.  
 Vermeld ook kort welke theorie of technieken uit de les je hebt toegepast.
 
-### Week 1
-## Wat heb je gemaakt?
+# Week 1
+## -Wat heb je gemaakt?
 ik heb het unity project gelinkt aan github, ik heb verschillende ideen bedacht voor het spel
 
-## hoe heb je dit gedaan?
+## -hoe heb je dit gedaan?
 met behulp van github desktop
 
-## Waar liep je tegenaan? 
+## -Waar liep je tegenaan? 
 het idee hoe ik dit auberhaupt kan uitvoeren
 
-## Welke theorie of Unity-onderdelen heb je geleerd of toegepast?
+## -Welke theorie of Unity-onderdelen heb je geleerd of toegepast?
 De github link, ik heb ook alvast wat animatie geoefend, dit kan wel van pas komen bij de game
 
-### Week 2
-Wat heb je toegevoegd of verbeterd?  
-Hoe heb je dit technisch opgelost?  
-Wat ging goed en wat wil je volgende week anders doen?  
-Welke nieuwe Unity-concepten of physics-principes kwamen aan bod?
+# Week 2
+## -Wat heb je toegevoegd of verbeterd? 
+ik heb simpele shooting gemaakt waarbij je de directtion kan verandereren een een collider functie waarddoor als de bal het "Geld" bal raakt dat die verdwijnd.
+ook heb ik een mooie gun sprite toegevoegd die ik zelf heb getekend. deze ga ik gebruiken om de ballen(bullets) te schieten.
+hierbij foto's/gif's van wat ik heb gemmaakt deze week:
+
+-Hoe heb je dit technisch opgelost?  
+-Wat ging goed en wat wil je volgende week anders doen?  
+-Welke nieuwe Unity-concepten of physics-principes kwamen aan bod?
 
 ### Week 3
 ... vul elke week verder aan.
