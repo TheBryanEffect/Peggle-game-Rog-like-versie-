@@ -23,7 +23,10 @@ Medival achtig met een donkere sfeer
 ## Structuur van het level
 - **Bovenaan:** schietplek (de speler richt en vuurt)  
 - **Midden:** veld vol gmuntjes 
-- **Onderaan:** opvangbak 
+- **Onderaan:** opvangbak
+## Schets game (Concept)
+![ShootyDuty Schets](IMG/ShootyDutySchets.png)
+
 
 ---
 
