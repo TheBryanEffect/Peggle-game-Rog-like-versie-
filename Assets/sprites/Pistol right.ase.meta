@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 44199235a0e07f94bb2372ea5230c67a
+guid: 33dbc6448ca214e4ca4014f1601605ff
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -127,7 +127,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Round_bullet
+  - name: Pistol right
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -137,9 +137,9 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 32
-      height: 32
-    spriteID: 80cb8cd9ba8552a498e1c48aab2d4cbe
+      width: 128
+      height: 63
+    spriteID: 60bb803a62074614394f30d002dea682
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -153,25 +153,25 @@ ScriptedImporter:
   asepriteLayers:
   - layerIndex: 0
     uuid:
-      value0: 4036974267
+      value0: 1016423793
       value1: 0
       value2: 0
       value3: 0
     guid: 0
-    name: Round_bullet
+    name: Pistol right
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Round_bullet
+    - name: Pistol right
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
         x: 0
         y: 0
-        width: 32
-        height: 32
-      spriteId: 80cb8cd9ba8552a498e1c48aab2d4cbe
+        width: 128
+        height: 63
+      spriteId: 60bb803a62074614394f30d002dea682
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
@@ -180,5 +180,5 @@ ScriptedImporter:
   platformSettings: []
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  previousTextureSize: {x: 64, y: 64}
-  canvasSize: {x: 32, y: 32}
+  previousTextureSize: {x: 256, y: 128}
+  canvasSize: {x: 128, y: 64}
