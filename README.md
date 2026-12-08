@@ -62,11 +62,22 @@ de bounciness en de velocity. deze kwamen zeker van pas en nog heel veel meer.
 
 -Hierbij foto's:
 
-![Gun Drawing](GunDrawing.png)
-![Showcase Shooting](Showcase%20shooting.gif)
+![Gun Drawing](IMG/GunDrawing.png)
+![Showcase Shooting](IMG/Showcase%20shooting.gif)
+---
+# Week 3
+-Wat heb je toegevoegd of verbeterd?
+ik heb een mik/shooting systeem gemaakt. ook heb ik wat sprites toegevoegd voor de "MoneyBalls" waar je op moet schieten, en een mooie beginnende UI met een counter die omhoog gaat als je de moneyballs raakt. 
+ook een ui die nog niet werkt maar er wel staat, namelijk voor de bullets, zodat je kan zien hoeveel kogels je over hebt.
 
-### Week 3
-## -Wat heb je toegevoegd of verbeterd? 
-... vul elke week verder aan.
+-hoe heb je dit gedaan?
+met behulp van de les kon ik een goed shooting systeem maken.
 
-![Flappy](https://static.wikia.nocookie.net/annoyingorange/images/1/19/FlappyBird.png/revision/latest?cb=20140725210326)
+-Waar liep je tegenaan?
+ik liep een beetje er tegen aan en hoe ik de counter moest maken voor het geld UI. maar dit is gelukt :)
+
+-Welke theorie of Unity-onderdelen heb je geleerd of toegepast?
+de line-renderer deze was nieuw voor mij en ik heb hier even mee gespeeld. deze was voor het mikken van het pistool.
+
+-Hierbij foto/s:
+![Showcase Shooting week 3](IMG/Week3progress.gif)
