@@ -10,7 +10,7 @@ public class Shoot : MonoBehaviour
     private LineRenderer _line;
     //we houden hiermee bij of de lijn actief is of niet
     private bool _lineActive = false;
-
+    public int money;
     //in de inspector moet de prefab van de bal in dit veld (variabele) gesleept worden.
     [SerializeField] private GameObject prefab;
     //kracht die de bal krijgt per seconde dat we de knop inhouden
@@ -24,6 +24,8 @@ public class Shoot : MonoBehaviour
     private float _pressTimer = 0f;
     //Totale kracht waarmee de bal wordt afgevoerd
     private float _launchForce = 0f;
+    public GameObject targetObject;
+
 
     private void Start()
     {
@@ -39,6 +41,8 @@ public class Shoot : MonoBehaviour
     {
         HandleShot();
     }
+
+
 
     //Die functie schrijven we zelf
     private void HandleShot()
@@ -90,4 +94,5 @@ public class Shoot : MonoBehaviour
             _line.SetPosition(1, Vector3.zero);
         }
     }
+   
 }
