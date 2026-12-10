@@ -29,7 +29,7 @@ public class Shoot : MonoBehaviour
 
     private void HandleShot()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             _pressTimer = 0f;
             
@@ -53,7 +53,7 @@ public class Shoot : MonoBehaviour
             _line.SetPosition(1, Vector3.right * _pressTimer * lineSpeed);
         }
 
-        if (Input.GetMouseButtonUp(0))
+        if (Input.GetKeyUp(KeyCode.Space))
         {
 
             
