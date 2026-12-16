@@ -23,7 +23,7 @@ public class MoneyBalls : MonoBehaviour
         {
             Totalmoney += moneyValue;
             Debug.Log("Huidig geld: " + Totalmoney);
-            Destroy(gameObject);
+            
         }
     }
 

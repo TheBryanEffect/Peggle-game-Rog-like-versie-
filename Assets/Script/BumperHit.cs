@@ -10,7 +10,7 @@ public class BumperHit : MonoBehaviour
         if (collision.gameObject.CompareTag("Bullet"))
         {
             onBumperHit?.Invoke(gameObject.tag, scoreValue);
-            Destroy(gameObject);
+            
         }
     }
 }

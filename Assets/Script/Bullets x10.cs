@@ -1,7 +1,13 @@
+using Unity.Hierarchy;
 using UnityEngine;
 
+
 public class Bulletsx10 : MonoBehaviour
+   
 {
+
+    [SerializeField]  private float Plusbullets;
+    [SerializeField]  private float NeededMoney;
    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,11 +24,11 @@ public class Bulletsx10 : MonoBehaviour
     void OnMouseDown()
     {
         
-        if (MoneyBalls.Totalmoney >= 20)
+        if (MoneyBalls.Totalmoney >= NeededMoney)
         {
-            Shoot.bullets += 10;
+            Shoot.bullets += Plusbullets;
             
-            MoneyBalls.Totalmoney -= 20;
+            MoneyBalls.Totalmoney -= NeededMoney;
         }
         else
         {
