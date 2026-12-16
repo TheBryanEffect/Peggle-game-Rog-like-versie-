@@ -81,3 +81,23 @@ de line-renderer deze was nieuw voor mij en ik heb hier even mee gespeeld. deze 
 
 -Hierbij foto/s:
 ![Showcase Shooting week 3](IMG/Week3progress.gif)
+
+# Week 4
+-Wat heb je toegevoegd of verbeterd?
+ik heb best veel eigen ideen toegevoegd en die van de lessen. ik heb namelijk het ammo sign laten werken en een ammo box toegevoegd die je kan kopen en gebruiken als extra ammo.
+met de lessen heb ik ook een Multiplier toegevoegd. telkens als je de zelfde kleur bal raakt schiet de multiplier met 1 omhoog, waardoor je meer geld dkan verdienen en rijker kan worden!
+
+-hoe heb je dit gedaan?
+ik heb mijn eigen ideen tot leven gebracht door middel van heel veel opzoeken. hierdoor heb ik veel nieuwe dingen geleerd bijvoorbeeld hoe je de ui koppelt aan het script.
+en de multipier met behulp van de lessen.
+
+-Waar liep je tegenaan?
+de multiplier ging soms wat snel. maar veder is alles gewoon gelukt en heb ik een mooi systeem gemaakt.
+
+-Welke theorie of Unity-onderdelen heb je geleerd of toegepast?
+de UI maken in unity.
+
+-Hierbij foto/s:
+![Showcase Shooting week 4](IMG/Week4progress.gif)
+
+
