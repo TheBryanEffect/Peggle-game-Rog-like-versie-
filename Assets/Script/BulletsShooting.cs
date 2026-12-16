@@ -40,6 +40,7 @@ public class Shoot : MonoBehaviour
             else
             {
                 _lineActive = true;
+                ComboSystem.ResetCombo();
             }
         }
 

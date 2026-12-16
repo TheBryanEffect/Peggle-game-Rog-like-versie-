@@ -18,11 +18,11 @@ public class Bulletsx10 : MonoBehaviour
     void OnMouseDown()
     {
         
-        if (MoneyBalls.Totalmoney >= 10)
+        if (MoneyBalls.Totalmoney >= 20)
         {
             Shoot.bullets += 10;
             
-            MoneyBalls.Totalmoney -= 10;
+            MoneyBalls.Totalmoney -= 20;
         }
         else
         {

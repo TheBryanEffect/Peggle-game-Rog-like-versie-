@@ -7,6 +7,9 @@ TagManager:
   - Ground
   - Bullet
   - MoneyBall
+  - BumperGroen
+  - BumperGeel
+  - MoneyBall2
   layers:
   - Default
   - TransparentFX
